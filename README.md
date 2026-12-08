@@ -26,6 +26,28 @@ Core tests (no Sierra headers):
 g++ -std=c++17 -O2 -o /tmp/orion_core_test orion_core_test.cpp && /tmp/orion_core_test
 ```
 
+## NoiseTrend
+
+Intraday trend strategy for NQ/MNQ on one-minute charts: EMA16 rising, close above the 8-bar high, efficiency ratio over 0.40, close outside the 14-session noise band (Zarattini, Aziz & Barbon), entries 09:40–15:00 New York, stop 2×ATR14, optional 3.5×ATR trail, flat at 15:55. The full specification, with sources, published results and the validation plan, is `docs/noise-trend/SPEC.md` (PDF: `docs/noise-trend/NoiseTrend-Spec.pdf`, rebuilt with `python3 docs/noise-trend/build_pdf.py`).
+
+One file for Sierra: `NoiseTrend.cpp`, with two studies:
+
+- **NoiseTrend**. Mode 0 plots signals, mode 1 trades (Sierra simulation unless *Send orders to broker* is Yes **and** *Live confirmation* is exactly `LIVE`), mode 2 runs the research backtest over the loaded history and writes a trades CSV plus `<file>.summary.txt`. Chart: one-minute bars, any time zone (bar times are converted to New York), 24-hour session, continuous contract.
+- **NoiseTrend Launcher**. Add it once to any chart: it opens the research chart (continuous, back-adjusted, one-minute, New York), adds NoiseTrend in research mode, and adds the Backtest Harness so later runs are file driven (`backtest/noise_trend_sc.py`).
+
+The strategy logic lives in `noisetrend_core.h` (no Sierra dependency) and is copied verbatim into `NoiseTrend.cpp` by `python3 tools/sync_noisetrend_core.py` (`--check` fails when they differ). Copy `backtest/noise_trend_calendar.csv` to `C:\SierraChart\Data\noise_trend_calendar.csv`; it lists holidays and early closes.
+
+Tests and checks:
+
+```
+g++ -std=c++17 -O2 -Wall -Wextra -o /tmp/nt_test noisetrend_core_test.cpp && /tmp/nt_test
+python3 tools/sync_noisetrend_core.py --check
+python3 backtest/noise_trend_parity.py      # C++ simulator vs independent Python reference, synthetic data
+(cd backtest && python3 -m unittest tests.test_noise_trend tests.test_noise_trend_synth tests.test_noise_trend_report)
+```
+
+Research runs on real data stay inside Sierra Chart (data licence): `python3 backtest/noise_trend_sc.py suite baseline` (also `ablations`, `grid`, `random`, `costs`), then `python3 backtest/noise_trend_report.py --out <dir>`.
+
 ## Other studies
 
 | Study | Source |

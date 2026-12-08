@@ -1,0 +1,245 @@
+date,type,note
+2010-01-01,holiday,New Year's Day
+2010-01-18,holiday,Martin Luther King Jr Day
+2010-02-15,holiday,Presidents Day
+2010-04-02,holiday,Good Friday
+2010-05-31,holiday,Memorial Day
+2010-07-05,holiday,Independence Day (observed)
+2010-09-06,holiday,Labor Day
+2010-11-25,holiday,Thanksgiving Day
+2010-11-26,early_close,Day after Thanksgiving
+2010-12-24,holiday,Christmas Day (observed)
+2011-01-17,holiday,Martin Luther King Jr Day
+2011-02-21,holiday,Presidents Day
+2011-04-22,holiday,Good Friday
+2011-05-30,holiday,Memorial Day
+2011-07-04,holiday,Independence Day
+2011-09-05,holiday,Labor Day
+2011-11-24,holiday,Thanksgiving Day
+2011-11-25,early_close,Day after Thanksgiving
+2011-12-26,holiday,Christmas Day (observed)
+2012-01-02,holiday,New Year's Day (observed)
+2012-01-16,holiday,Martin Luther King Jr Day
+2012-02-20,holiday,Presidents Day
+2012-04-06,holiday,Good Friday
+2012-05-28,holiday,Memorial Day
+2012-07-03,early_close,Early close before Independence Day
+2012-07-04,holiday,Independence Day
+2012-09-03,holiday,Labor Day
+2012-10-29,closed,Hurricane Sandy
+2012-10-30,closed,Hurricane Sandy
+2012-11-22,holiday,Thanksgiving Day
+2012-11-23,early_close,Day after Thanksgiving
+2012-12-24,early_close,Christmas Eve
+2012-12-25,holiday,Christmas Day
+2013-01-01,holiday,New Year's Day
+2013-01-21,holiday,Martin Luther King Jr Day
+2013-02-18,holiday,Presidents Day
+2013-03-29,holiday,Good Friday
+2013-05-27,holiday,Memorial Day
+2013-07-03,early_close,Early close before Independence Day
+2013-07-04,holiday,Independence Day
+2013-09-02,holiday,Labor Day
+2013-11-28,holiday,Thanksgiving Day
+2013-11-29,early_close,Day after Thanksgiving
+2013-12-24,early_close,Christmas Eve
+2013-12-25,holiday,Christmas Day
+2014-01-01,holiday,New Year's Day
+2014-01-20,holiday,Martin Luther King Jr Day
+2014-02-17,holiday,Presidents Day
+2014-04-18,holiday,Good Friday
+2014-05-26,holiday,Memorial Day
+2014-07-03,early_close,Early close before Independence Day
+2014-07-04,holiday,Independence Day
+2014-09-01,holiday,Labor Day
+2014-11-27,holiday,Thanksgiving Day
+2014-11-28,early_close,Day after Thanksgiving
+2014-12-24,early_close,Christmas Eve
+2014-12-25,holiday,Christmas Day
+2015-01-01,holiday,New Year's Day
+2015-01-19,holiday,Martin Luther King Jr Day
+2015-02-16,holiday,Presidents Day
+2015-04-03,holiday,Good Friday
+2015-05-25,holiday,Memorial Day
+2015-07-03,holiday,Independence Day (observed)
+2015-09-07,holiday,Labor Day
+2015-11-26,holiday,Thanksgiving Day
+2015-11-27,early_close,Day after Thanksgiving
+2015-12-24,early_close,Christmas Eve
+2015-12-25,holiday,Christmas Day
+2016-01-01,holiday,New Year's Day
+2016-01-18,holiday,Martin Luther King Jr Day
+2016-02-15,holiday,Presidents Day
+2016-03-25,holiday,Good Friday
+2016-05-30,holiday,Memorial Day
+2016-07-04,holiday,Independence Day
+2016-09-05,holiday,Labor Day
+2016-11-24,holiday,Thanksgiving Day
+2016-11-25,early_close,Day after Thanksgiving
+2016-12-26,holiday,Christmas Day (observed)
+2017-01-02,holiday,New Year's Day (observed)
+2017-01-16,holiday,Martin Luther King Jr Day
+2017-02-20,holiday,Presidents Day
+2017-04-14,holiday,Good Friday
+2017-05-29,holiday,Memorial Day
+2017-07-03,early_close,Early close before Independence Day
+2017-07-04,holiday,Independence Day
+2017-09-04,holiday,Labor Day
+2017-11-23,holiday,Thanksgiving Day
+2017-11-24,early_close,Day after Thanksgiving
+2017-12-25,holiday,Christmas Day
+2018-01-01,holiday,New Year's Day
+2018-01-15,holiday,Martin Luther King Jr Day
+2018-02-19,holiday,Presidents Day
+2018-03-30,holiday,Good Friday
+2018-05-28,holiday,Memorial Day
+2018-07-03,early_close,Early close before Independence Day
+2018-07-04,holiday,Independence Day
+2018-09-03,holiday,Labor Day
+2018-11-22,holiday,Thanksgiving Day
+2018-11-23,early_close,Day after Thanksgiving
+2018-12-05,closed,National day of mourning George H W Bush
+2018-12-24,early_close,Christmas Eve
+2018-12-25,holiday,Christmas Day
+2019-01-01,holiday,New Year's Day
+2019-01-21,holiday,Martin Luther King Jr Day
+2019-02-18,holiday,Presidents Day
+2019-04-19,holiday,Good Friday
+2019-05-27,holiday,Memorial Day
+2019-07-03,early_close,Early close before Independence Day
+2019-07-04,holiday,Independence Day
+2019-09-02,holiday,Labor Day
+2019-11-28,holiday,Thanksgiving Day
+2019-11-29,early_close,Day after Thanksgiving
+2019-12-24,early_close,Christmas Eve
+2019-12-25,holiday,Christmas Day
+2020-01-01,holiday,New Year's Day
+2020-01-20,holiday,Martin Luther King Jr Day
+2020-02-17,holiday,Presidents Day
+2020-04-10,holiday,Good Friday
+2020-05-25,holiday,Memorial Day
+2020-07-03,holiday,Independence Day (observed)
+2020-09-07,holiday,Labor Day
+2020-11-26,holiday,Thanksgiving Day
+2020-11-27,early_close,Day after Thanksgiving
+2020-12-24,early_close,Christmas Eve
+2020-12-25,holiday,Christmas Day
+2021-01-01,holiday,New Year's Day
+2021-01-18,holiday,Martin Luther King Jr Day
+2021-02-15,holiday,Presidents Day
+2021-04-02,holiday,Good Friday
+2021-05-31,holiday,Memorial Day
+2021-07-05,holiday,Independence Day (observed)
+2021-09-06,holiday,Labor Day
+2021-11-25,holiday,Thanksgiving Day
+2021-11-26,early_close,Day after Thanksgiving
+2021-12-24,holiday,Christmas Day (observed)
+2022-01-17,holiday,Martin Luther King Jr Day
+2022-02-21,holiday,Presidents Day
+2022-04-15,holiday,Good Friday
+2022-05-30,holiday,Memorial Day
+2022-06-20,holiday,Juneteenth National Independence Day (observed)
+2022-07-04,holiday,Independence Day
+2022-09-05,holiday,Labor Day
+2022-11-24,holiday,Thanksgiving Day
+2022-11-25,early_close,Day after Thanksgiving
+2022-12-26,holiday,Christmas Day (observed)
+2023-01-02,holiday,New Year's Day (observed)
+2023-01-16,holiday,Martin Luther King Jr Day
+2023-02-20,holiday,Presidents Day
+2023-04-07,holiday,Good Friday
+2023-05-29,holiday,Memorial Day
+2023-06-19,holiday,Juneteenth National Independence Day
+2023-07-03,early_close,Early close before Independence Day
+2023-07-04,holiday,Independence Day
+2023-09-04,holiday,Labor Day
+2023-11-23,holiday,Thanksgiving Day
+2023-11-24,early_close,Day after Thanksgiving
+2023-12-25,holiday,Christmas Day
+2024-01-01,holiday,New Year's Day
+2024-01-15,holiday,Martin Luther King Jr Day
+2024-02-19,holiday,Presidents Day
+2024-03-29,holiday,Good Friday
+2024-05-27,holiday,Memorial Day
+2024-06-19,holiday,Juneteenth National Independence Day
+2024-07-03,early_close,Early close before Independence Day
+2024-07-04,holiday,Independence Day
+2024-09-02,holiday,Labor Day
+2024-11-28,holiday,Thanksgiving Day
+2024-11-29,early_close,Day after Thanksgiving
+2024-12-24,early_close,Christmas Eve
+2024-12-25,holiday,Christmas Day
+2025-01-01,holiday,New Year's Day
+2025-01-09,closed,National day of mourning Jimmy Carter
+2025-01-20,holiday,Martin Luther King Jr Day
+2025-02-17,holiday,Presidents Day
+2025-04-18,holiday,Good Friday
+2025-05-26,holiday,Memorial Day
+2025-06-19,holiday,Juneteenth National Independence Day
+2025-07-03,early_close,Early close before Independence Day
+2025-07-04,holiday,Independence Day
+2025-09-01,holiday,Labor Day
+2025-11-27,holiday,Thanksgiving Day
+2025-11-28,early_close,Day after Thanksgiving
+2025-12-24,early_close,Christmas Eve
+2025-12-25,holiday,Christmas Day
+2026-01-01,holiday,New Year's Day
+2026-01-19,holiday,Martin Luther King Jr Day
+2026-02-16,holiday,Presidents Day
+2026-04-03,holiday,Good Friday
+2026-05-25,holiday,Memorial Day
+2026-06-19,holiday,Juneteenth National Independence Day
+2026-07-03,holiday,Independence Day (observed)
+2026-09-07,holiday,Labor Day
+2026-11-26,holiday,Thanksgiving Day
+2026-11-27,early_close,Day after Thanksgiving
+2026-12-24,early_close,Christmas Eve
+2026-12-25,holiday,Christmas Day
+2027-01-01,holiday,New Year's Day
+2027-01-18,holiday,Martin Luther King Jr Day
+2027-02-15,holiday,Presidents Day
+2027-03-26,holiday,Good Friday
+2027-05-31,holiday,Memorial Day
+2027-06-18,holiday,Juneteenth National Independence Day (observed)
+2027-07-05,holiday,Independence Day (observed)
+2027-09-06,holiday,Labor Day
+2027-11-25,holiday,Thanksgiving Day
+2027-11-26,early_close,Day after Thanksgiving
+2027-12-24,holiday,Christmas Day (observed)
+2028-01-17,holiday,Martin Luther King Jr Day
+2028-02-21,holiday,Presidents Day
+2028-04-14,holiday,Good Friday
+2028-05-29,holiday,Memorial Day
+2028-06-19,holiday,Juneteenth National Independence Day
+2028-07-03,early_close,Early close before Independence Day
+2028-07-04,holiday,Independence Day
+2028-09-04,holiday,Labor Day
+2028-11-23,holiday,Thanksgiving Day
+2028-11-24,early_close,Day after Thanksgiving
+2028-12-25,holiday,Christmas Day
+2029-01-01,holiday,New Year's Day
+2029-01-15,holiday,Martin Luther King Jr Day
+2029-02-19,holiday,Presidents Day
+2029-03-30,holiday,Good Friday
+2029-05-28,holiday,Memorial Day
+2029-06-19,holiday,Juneteenth National Independence Day
+2029-07-03,early_close,Early close before Independence Day
+2029-07-04,holiday,Independence Day
+2029-09-03,holiday,Labor Day
+2029-11-22,holiday,Thanksgiving Day
+2029-11-23,early_close,Day after Thanksgiving
+2029-12-24,early_close,Christmas Eve
+2029-12-25,holiday,Christmas Day
+2030-01-01,holiday,New Year's Day
+2030-01-21,holiday,Martin Luther King Jr Day
+2030-02-18,holiday,Presidents Day
+2030-04-19,holiday,Good Friday
+2030-05-27,holiday,Memorial Day
+2030-06-19,holiday,Juneteenth National Independence Day
+2030-07-03,early_close,Early close before Independence Day
+2030-07-04,holiday,Independence Day
+2030-09-02,holiday,Labor Day
+2030-11-28,holiday,Thanksgiving Day
+2030-11-29,early_close,Day after Thanksgiving
+2030-12-24,early_close,Christmas Eve
+2030-12-25,holiday,Christmas Day
