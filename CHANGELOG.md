@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-08
+
+### NoiseTrend (DAW-172)
+
+- New `NoiseTrend.cpp`: NQ/MNQ noise-band intraday trend strategy reconstructed from the AlgoVibes video and the viewer's PDF. Studies **NoiseTrend** (signals, trade, research modes; live orders need two keys) and **NoiseTrend Launcher** (opens the research chart and installs the study and the Backtest Harness).
+- `noisetrend_core.h` holds the logic without Sierra dependencies; `tools/sync_noisetrend_core.py` copies it into `NoiseTrend.cpp`; `noisetrend_core_test.cpp` tests it; `noisetrend_sim.cpp` runs it on a CSV.
+- `backtest/noise_trend.py`: independent Python reference; `noise_trend_parity.py` compares it with the C++ simulator on synthetic data from `noise_trend_synth.py`; `noise_trend_calendar.py` generates the holiday/early-close calendar.
+- `backtest/noise_trend_sc.py` drives research runs inside Sierra through the Backtest Harness; `noise_trend_report.py` analyses the exported trade lists.
+- Specification and PDF in `docs/noise-trend/`.
+- `bundle.py` bundles `NoiseTrend.cpp` by default.
+
 ## 2026-09-11
 
 ### Orion

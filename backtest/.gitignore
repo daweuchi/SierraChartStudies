@@ -7,3 +7,8 @@ demo-out/
 demo-report.html
 params.guide.json
 runs/
+# NoiseTrend research artefacts (DAW-172): run dirs plus generated reports.
+report.md
+report.html
+metrics.json
+noise_trend_report/

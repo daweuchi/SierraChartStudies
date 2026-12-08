@@ -1,0 +1,227 @@
+/* Print stylesheet for the NoiseTrend specification PDF.
+ * A4, ~18mm margins, page numbers, running title, full-width tables,
+ * wrapped code blocks so nothing clips at the right margin. */
+
+@page {
+  size: A4;
+  margin: 18mm 18mm 22mm 18mm;
+
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+    font-size: 9pt;
+    color: #555;
+  }
+
+  @bottom-left {
+    content: "NoiseTrend Spec \00B7  DAW-172";
+    font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+    font-size: 8pt;
+    color: #888;
+  }
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", system-ui, sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #161616;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: 24pt;
+  line-height: 1.25;
+  margin: 0 0 12px 0;
+}
+
+/* Every Part heading (all h2 elements in SPEC.md are Part headings). */
+h2 {
+  break-before: page;
+  font-size: 17pt;
+  line-height: 1.3;
+  margin: 0 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #222;
+}
+
+h3 {
+  font-size: 13pt;
+  margin: 20px 0 8px 0;
+}
+
+h4 {
+  font-size: 11pt;
+  margin: 16px 0 6px 0;
+}
+
+p {
+  margin: 8px 0;
+}
+
+a {
+  color: #1a4fa0;
+  text-decoration: none;
+}
+
+/* First metadata table under the title: borderless title block. */
+table.title-block {
+  width: auto;
+  margin: 12px 0;
+  font-size: 10pt;
+}
+
+table.title-block th,
+table.title-block td {
+  border: none;
+  padding: 2px 14px 2px 0;
+  vertical-align: top;
+}
+
+table.title-block thead {
+  display: none;
+}
+
+table.title-block tbody tr:nth-child(even) td {
+  background: transparent;
+}
+
+/* Table of contents inserted after the title block. */
+nav.toc {
+  margin: 16px 0 8px 0;
+}
+
+nav.toc .toc-title {
+  font-size: 14pt;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+nav.toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav.toc li {
+  margin: 2px 0;
+  font-size: 10pt;
+}
+
+nav.toc li.toc-h3 {
+  padding-left: 1.6em;
+}
+
+nav.toc a {
+  color: #161616;
+}
+
+/* Body tables: full width, light borders, zebra rows, repeated header. */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 9.5pt;
+  line-height: 1.45;
+  table-layout: auto;
+}
+
+thead {
+  display: table-header-group;
+}
+
+thead th {
+  background: #e9e9ea;
+}
+
+th,
+td {
+  border: 1px solid #c6c6c6;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+/* With word-break/overflow-wrap normal, short words (Id, Idx, Gate) cannot
+ * break mid-word; long paths in cells still wrap via td code below. */
+td code,
+th code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+tbody tr:nth-child(even) td {
+  background: #f6f6f6;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+/* Code: monospace, light background, wrapped so nothing is clipped. */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 9.5pt;
+}
+
+p code,
+li code,
+td code,
+th code {
+  background: #f0f0ef;
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+pre {
+  background: #f4f4f3;
+  border: 1px solid #d8d8d8;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 7.3pt;
+  line-height: 1.3;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  page-break-inside: avoid;
+}
+
+pre code {
+  font-size: 7.3pt;
+  line-height: 1.3;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #c6c6c6;
+  margin: 24px 0;
+}
+
+blockquote {
+  border-left: 3px solid #c6c6c6;
+  margin: 12px 0;
+  padding: 4px 0 4px 12px;
+  color: #333;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Each --append document starts on a new page. */
+section.appendix {
+  break-before: page;
+}

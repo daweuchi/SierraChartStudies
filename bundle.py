@@ -26,6 +26,7 @@ DEFAULT_SOURCES = [
     "InitialBalanceStatistics.cpp",
     "PropRiskOverlay.cpp",
     "OrionExecutor.cpp",
+    "NoiseTrend.cpp",
     "backtest/exporter/BacktestExporter.cpp",
 ]
 

@@ -46,6 +46,26 @@
 - After edits: run core tests, syntax-check, `python3 bundle.py --install`,
   update README + CHANGELOG (dated `### Orion` section).
 
+## NoiseTrend (`NoiseTrend.cpp`)
+
+- Spec is normative: `docs/noise-trend/SPEC.md` (Parts II–III). Change the spec
+  first, then the C++ core, the Python reference and the study together.
+- Logic lives in `noisetrend_core.h` (no Sierra dependency, `#pragma once`, no
+  `#define`, min/max written as `(std::max)(a, b)` because Sierra/Windows headers
+  define `min`/`max` macros). Never edit the core block inside `NoiseTrend.cpp`:
+  edit the header, then `python3 tools/sync_noisetrend_core.py`; `--check` must
+  exit 0 before committing.
+- Gates: `noisetrend_core_test.cpp` (g++), `backtest/noise_trend_parity.py`
+  (C++ simulator vs independent Python reference on synthetic data, must report
+  0 mismatches), the three `backtest/tests/test_noise_trend*.py` modules, and a
+  real-header build: `~/SierraChart/bin/sierra-build-studies NoiseTrend.cpp`
+  (the real `sierrachart.h` is in the live install's `ACS_Source`).
+- Input indices 0–38 and subgraphs 0–10 are append-only. Inputs 2 and 3 are the
+  two live keys; `backtest/noise_trend_sc.py` must never write them.
+- Sierra's data licence keeps raw market data inside Sierra: research runs on
+  real data go through research mode (mode 2) and only trade lists and
+  summaries leave Sierra. Do not read `.scid` files for this study.
+
 ## Backtesting
 
 `backtest/` holds the local assessment harness: `python3 backtest/bt.py demo --out demo-report.html`.
